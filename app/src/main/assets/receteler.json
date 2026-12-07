@@ -1,0 +1,179 @@
+{
+  "aciklama": "Reçete ve olası alerjen veritabanı. Tablo 1: yemek -> malzeme (yemekler). Tablo 2: malzeme -> alerjen (malzeme_alerjen). Alerjenler iki tablonun birleştirilmesiyle uygulamada otomatik türetilir. Alerjen grupları: Türk Gıda Kodeksi Gıda Etiketleme ve Tüketicileri Bilgilendirme Yönetmeliği Ek-1 (14 grup). bazi_tariflerde=true: malzeme kaynakların yalnızca bir kısmında geçer.",
+  "alerjen_gruplari": [
+    "Gluten içeren tahıllar",
+    "Kabuklular",
+    "Yumurta",
+    "Balık",
+    "Yer fıstığı",
+    "Soya",
+    "Süt (laktoz dahil)",
+    "Sert kabuklu meyveler",
+    "Kereviz",
+    "Hardal",
+    "Susam",
+    "Kükürt dioksit ve sülfitler",
+    "Acı bakla (lupin)",
+    "Yumuşakçalar"
+  ],
+  "malzeme_alerjen": {
+    "un": ["Gluten içeren tahıllar"],
+    "bulgur": ["Gluten içeren tahıllar"],
+    "pilavlık bulgur": ["Gluten içeren tahıllar"],
+    "bayat ekmek içi / galeta unu": ["Gluten içeren tahıllar"],
+    "arpa şehriye": ["Gluten içeren tahıllar"],
+    "şehriye": ["Gluten içeren tahıllar"],
+    "durum buğdayı makarnası": ["Gluten içeren tahıllar"],
+    "tereyağı": ["Süt (laktoz dahil)"],
+    "yoğurt": ["Süt (laktoz dahil)"],
+    "peynir": ["Süt (laktoz dahil)"],
+    "yumurta": ["Yumurta"],
+    "yumurta sarısı": ["Yumurta"],
+    "hardal": ["Hardal"]
+  },
+  "yemekler": {
+    "Mercimek": {
+      "ad": "Mercimek Çorbası",
+      "kategori": "Çorba",
+      "malzemeler": [
+        {"ad": "kırmızı mercimek"},
+        {"ad": "soğan"},
+        {"ad": "havuç"},
+        {"ad": "sıvı yağ"},
+        {"ad": "tereyağı", "bazi_tariflerde": true},
+        {"ad": "salça"},
+        {"ad": "un", "bazi_tariflerde": true}
+      ],
+      "kaynaklar": [
+        "yemek.com — Mercimek çorbası (lokanta usulü): https://yemek.com/tarif/mercimek-corbasi/",
+        "Acıbadem Hayat — Mercimek çorbası tarifi: https://www.acibadem.com.tr/hayat/mercimek-corbasi-tarifi/"
+      ]
+    },
+    "Ezogelin": {
+      "ad": "Ezogelin Çorbası",
+      "kategori": "Çorba",
+      "malzemeler": [
+        {"ad": "kırmızı mercimek"},
+        {"ad": "bulgur"},
+        {"ad": "pirinç"},
+        {"ad": "soğan"},
+        {"ad": "salça"},
+        {"ad": "nane"},
+        {"ad": "pul biber"},
+        {"ad": "tereyağı"}
+      ],
+      "kaynaklar": [
+        "yemek.com — Klasik ezogelin çorbası: https://yemek.com/tarif/klasik-ezogelin-corbasi/",
+        "Milliyet Pembenar — Ezogelin çorbası tarifi: https://www.milliyet.com.tr/ezogelin-corbasi-tarifi-pembenar-detay-corbalar-2239735/"
+      ]
+    },
+    "Yayla": {
+      "ad": "Yayla Çorbası",
+      "kategori": "Çorba",
+      "malzemeler": [
+        {"ad": "yoğurt"},
+        {"ad": "pirinç"},
+        {"ad": "yumurta sarısı"},
+        {"ad": "un"},
+        {"ad": "kuru nane"},
+        {"ad": "tereyağı"}
+      ],
+      "kaynaklar": [
+        "yemek.com — Yayla çorbası: https://yemek.com/tarif/yayla-corbasi/",
+        "Acıbadem Hayat — Yoğurt (yayla) çorbası tarifi: https://www.acibadem.com.tr/hayat/yogurt-yayla-corbasi-tarifi/"
+      ]
+    },
+    "Izgara_kofte": {
+      "ad": "Izgara Köfte",
+      "kategori": "Ana yemek",
+      "malzemeler": [
+        {"ad": "dana kıyma"},
+        {"ad": "soğan"},
+        {"ad": "bayat ekmek içi / galeta unu"},
+        {"ad": "baharat"},
+        {"ad": "yumurta", "bazi_tariflerde": true}
+      ],
+      "kaynaklar": [
+        "yemek.com — Izgara köfte: https://yemek.com/tarif/izgara-kofte/",
+        "Milliyet — Izgara köfte tarifi: https://www.milliyet.com.tr/yemek/tarif/izgara-kofte-tarifi-2246910"
+      ]
+    },
+    "Kuru_Fasulye": {
+      "ad": "Kuru Fasulye",
+      "kategori": "Ana yemek",
+      "malzemeler": [
+        {"ad": "kuru fasulye"},
+        {"ad": "soğan"},
+        {"ad": "salça"},
+        {"ad": "sıvı yağ"},
+        {"ad": "tereyağı", "bazi_tariflerde": true},
+        {"ad": "et", "bazi_tariflerde": true}
+      ],
+      "kaynaklar": [
+        "yemek.com — Kuru fasulye: https://yemek.com/tarif/kuru-fasulye-1/",
+        "T.C. Kültür ve Turizm Bakanlığı — Dry bean stew with meat: https://www.ktb.gov.tr/EN-98944/dry-bean-stew-with-meat.html"
+      ]
+    },
+    "Tavuk Izgara": {
+      "ad": "Tavuk Izgara",
+      "kategori": "Ana yemek",
+      "malzemeler": [
+        {"ad": "tavuk göğsü / but"},
+        {"ad": "zeytinyağı"},
+        {"ad": "baharat"},
+        {"ad": "yoğurt", "bazi_tariflerde": true},
+        {"ad": "hardal", "bazi_tariflerde": true}
+      ],
+      "kaynaklar": [
+        "yemek.com — Izgara tavuk: https://yemek.com/tarif/izgara-tavuk/",
+        "Arçelik — Izgara tavuk şiş tarifi: https://www.arcelik.com.tr/blog/izgara-tavuk-sis-tarifi"
+      ]
+    },
+    "Bulgur_Pilav": {
+      "ad": "Bulgur Pilavı",
+      "kategori": "Yardımcı yemek",
+      "malzemeler": [
+        {"ad": "pilavlık bulgur"},
+        {"ad": "soğan"},
+        {"ad": "biber"},
+        {"ad": "salça"},
+        {"ad": "sıvı yağ"},
+        {"ad": "tereyağı", "bazi_tariflerde": true},
+        {"ad": "şehriye", "bazi_tariflerde": true}
+      ],
+      "kaynaklar": [
+        "yemek.com — Bulgur pilavı: https://yemek.com/tarif/bulgur-pilavi/",
+        "Acıbadem Hayat — Bulgur pilavı tarifi: https://www.acibadem.com.tr/hayat/bulgur-pilavi-tarifi/"
+      ]
+    },
+    "Pirinc_Pilav": {
+      "ad": "Pirinç Pilavı",
+      "kategori": "Yardımcı yemek",
+      "malzemeler": [
+        {"ad": "pirinç"},
+        {"ad": "tereyağı"},
+        {"ad": "tuz"},
+        {"ad": "arpa şehriye", "bazi_tariflerde": true}
+      ],
+      "kaynaklar": [
+        "yemek.com — Tereyağlı pilav: https://yemek.com/tarif/tereyagli-pilav/",
+        "Kevser'in Mutfağı — Pirinç pilavı: https://www.kevserinmutfagi.com/pirinc-pilavi.html"
+      ]
+    },
+    "Makarna": {
+      "ad": "Makarna",
+      "kategori": "Yardımcı yemek",
+      "malzemeler": [
+        {"ad": "durum buğdayı makarnası"},
+        {"ad": "salça / sos"},
+        {"ad": "sıvı yağ"},
+        {"ad": "tereyağı", "bazi_tariflerde": true},
+        {"ad": "peynir", "bazi_tariflerde": true}
+      ],
+      "kaynaklar": [
+        "yemek.com — Salçalı makarna: https://yemek.com/tarif/salcali-makarna/",
+        "yemek.com — Baharatlı salçalı makarna: https://yemek.com/tarif/baharatli-salcali-makarna/"
+      ]
+    }
+  }
+}
